@@ -13,6 +13,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&amp;display=swap" rel="stylesheet"/>
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet"/>
 <link href="Css/Home.css" rel="stylesheet"/>
+<link href="Css/Home.css" rel="stylesheet"/>
+<link href="Css/Projects.css" rel="stylesheet"/>
+
 <link href="Images/favicon.ico" rel="shortcut icon" type="image/ico"/>
 <script src="https://unpkg.com/@splinetool/viewer@1.12.32/build/spline-viewer.js" type="module"></script> <!--Spline-->
 </head>
@@ -139,72 +142,94 @@
 <p19 class="noselect hover-text12">MediaPipe</p19>
 <p20 class="noselect hover-text13">Tensorflow</p20>
 <div class="skills-bar"></div><div aria-label="Skills timeline" class="skills-original-responsive"><svg aria-hidden="true" class="skills-connections" preserveaspectratio="none" viewbox="0 0 1400 440" xmlns="http://www.w3.org/2000/svg"><path class="skills-spine" d="M0 210 H1400"></path><path class="skills-branch" d="M 22 210 Q 56 188 100 140"></path><path class="skills-branch" d="M 35 210 Q 70 254 100 292"></path><path class="skills-branch" d="M 222 210 Q 256 188 300 140"></path><path class="skills-branch" d="M 235 210 Q 270 254 300 292"></path><path class="skills-branch" d="M 422 210 Q 456 188 500 140"></path><path class="skills-branch" d="M 435 210 Q 470 254 500 292"></path><path class="skills-branch" d="M 622 210 Q 656 188 700 140"></path><path class="skills-branch" d="M 635 210 Q 670 254 700 292"></path><path class="skills-branch" d="M 822 210 Q 856 188 900 140"></path><path class="skills-branch" d="M 835 210 Q 870 254 900 292"></path><path class="skills-branch" d="M 1022 210 Q 1056 188 1100 140"></path><path class="skills-branch" d="M 1035 210 Q 1070 254 1100 292"></path><path class="skills-branch" d="M 1222 210 Q 1256 188 1300 140"></path><path class="skills-branch" d="M 1235 210 Q 1270 254 1300 292"></path></svg><div class="skill-tile top" style="--n:0"><img alt="C++" loading="lazy" src="Images/c++.png"/><span>C++</span></div><div class="skill-tile bottom" style="--n:0"><span>Pytorch</span><img alt="Pytorch" loading="lazy" src="Images/pytorch.png"/></div><div class="skill-tile top" style="--n:1"><img alt="Java" loading="lazy" src="Images/java.png"/><span>Java</span></div><div class="skill-tile bottom" style="--n:1"><span>OpenCV</span><img alt="OpenCV" loading="lazy" src="Images/OpenCv.png"/></div><div class="skill-tile top" style="--n:2"><img alt="Html" loading="lazy" src="Images/html 5.png"/><span>Html</span></div><div class="skill-tile bottom" style="--n:2"><span>Tensorflow</span><img alt="Tensorflow" loading="lazy" src="Images/Tensorflow.png"/></div><div class="skill-tile top" style="--n:3"><img alt="Css" loading="lazy" src="Images/css3.png"/><span>Css</span></div><div class="skill-tile bottom" style="--n:3"><span>CAD</span><img alt="CAD" loading="lazy" src="Images/cad.png"/></div><div class="skill-tile top" style="--n:4"><img alt="JavaScript" loading="lazy" src="Images/JavaScript.png"/><span>JavaScript</span></div><div class="skill-tile bottom" style="--n:4"><span>ML/AI</span><img alt="ML/AI" loading="lazy" src="Images/ai.jpeg"/></div><div class="skill-tile top" style="--n:5"><img alt="Python" loading="lazy" src="Images/Python-logo.png"/><span>Python</span></div><div class="skill-tile bottom" style="--n:5"><span>CFD</span><img alt="CFD" loading="lazy" src="Images/CFD.png"/></div><div class="skill-tile top" style="--n:6"><img alt="MediaPipe" loading="lazy" src="Images/mediapipe.png"/><span>MediaPipe</span></div><div class="skill-tile bottom" style="--n:6"><span>FEA</span><img alt="FEA" loading="lazy" src="Images/FEA.png"/></div></div></section>
-<section class="section" id="Projects">
-<h4 class="noselect">Projects</h4>
 
-<div class="projects-dropdown-container">
-<div class="project-dropdown project-1">
-<input id="project-ai-asl" type="checkbox"/>
-<label class="project-dropdown__face" for="project-ai-asl">
-<span class="project-dropdown__text noselect">AI ASL Detection</span>
-<span class="project-dropdown__arrow"></span>
-</label>
-<div class="project-dropdown__items">
-<div class="noselect">
-          Using MediaPipe, TensorFlow, OpenCV, PyTorch, and Python to train a new AI model
-          to recognize ASL hand signals and output to the screen what gesture you are making
-          with either one or both hands.
+<section class="section" id="Projects">
+
+    <h4 class="noselect">Projects</h4>
+
+    <div class="projects-dropdown-container">
+
+        <!-- AI ASL Detection -->
+
+        <div class="project-dropdown project-1">
+
+            <button
+                type="button"
+                class="project-dropdown__face"
+                onclick="openProject('projects/asl.html')">
+
+                <span class="project-dropdown__text">
+                    AI ASL Detection
+                </span>
+
+                <span class="project-open-arrow">↗</span>
+
+            </button>
+
         </div>
-</div>
-</div>
-<div class="project-dropdown project-2">
-<input id="project-guitar" type="checkbox"/>
-<label class="project-dropdown__face" for="project-guitar">
-<span class="project-dropdown__text noselect">Custom Guitar</span>
-<span class="project-dropdown__arrow"></span>
-</label>
-<div class="project-dropdown__items">
-<div class="noselect">
-          Using a 3D scanner and guitars I own, I will scan two different guitars, import them
-          into CAD, merge the two body styles together, and customize features such as the body
-          shape, hardware, and whammy bar.
+
+
+        <!-- Custom Guitar -->
+
+        <div class="project-dropdown project-2">
+
+            <button
+                type="button"
+                class="project-dropdown__face"
+                onclick="openProject('projects/guitar.html')">
+
+                <span class="project-dropdown__text">
+                    Custom Guitar
+                </span>
+
+                <span class="project-open-arrow">↗</span>
+
+            </button>
+
         </div>
-</div>
-</div>
-<div class="project-dropdown project-3">
-<input id="project-portfolio" type="checkbox"/>
-<label class="project-dropdown__face" for="project-portfolio">
-<span class="project-dropdown__text noselect">Portfolio Website</span>
-<span class="project-dropdown__arrow"></span>
-</label>
-<div class="project-dropdown__items">
-<div class="noselect">
-          A personal portfolio website built with HTML, CSS, and JavaScript to showcase my
-          engineering, programming, and design projects.
+
+
+        <!-- Portfolio Website -->
+
+        <div class="project-dropdown project-3">
+
+            <button
+                type="button"
+                class="project-dropdown__face"
+                onclick="openProject('projects/portfolio.html')">
+
+                <span class="project-dropdown__text">
+                    Portfolio Website
+                </span>
+
+                <span class="project-open-arrow">↗</span>
+
+            </button>
+
         </div>
-</div>
-</div>
-<div class="project-dropdown project-4">
-<input id="project-senior-design" type="checkbox"/>
-<label class="project-dropdown__face" for="project-senior-design">
-<span class="project-dropdown__text noselect">Senior Design</span>
-<span class="project-dropdown__arrow"></span>
-</label>
-<div class="project-dropdown__items">
-<div class="noselect">
-          Our group is creating an Remote Controlled electric boat that also has use hold 60lbs from scratch to be used in the PEP compition for 2027. We will be building a brand new Hull and redoing all electronics, we are going to 
-          use CFD and FEA to optimize our design for efficiency and reliability since we have to cover 1 nautical mile.
+
+
+        <!-- Senior Design -->
+
+        <div class="project-dropdown project-4">
+
+            <button
+                type="button"
+                class="project-dropdown__face"
+                onclick="openProject('projects/senior-design.html')">
+
+                <span class="project-dropdown__text">
+                    Senior Design
+                </span>
+
+                <span class="project-open-arrow">↗</span>
+
+            </button>
+
         </div>
-</div>
-</div>
-</div>
-<svg class="goo-svg" xmlns="http://www.w3.org/2000/svg">
-<filter id="goo">
-<fegaussianblur in="SourceGraphic" result="blur" stddeviation="10"></fegaussianblur>
-<fecolormatrix in="blur" result="goo" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7"></fecolormatrix>
-<feblend in="SourceGraphic" in2="goo"></feblend>
-</filter>
-</svg>
+
+    </div>
+
 </section>
 <section class="section" id="Contact">
 <h5 class="noselect">Contact:</h5>
@@ -242,7 +267,7 @@
 <li>
 <a href="mailto:Alexferdico57@gmail.com" rel="noopener noreferrer" target="_blank">
 <i class="fas fa-envelope"></i>
-<span class="noselect">Alexferdico57@gmail.com</span>
+<span class="noselect">Alexferdico03@gmail.com</span>
 </a>
 </li>
 </ul>
@@ -262,9 +287,47 @@
 <footer>
 <p>© 2026 Alex Ferdico. Planet Earth. All Rights Reserved.</p>
 </footer>
+
 <script src="JavaScript/Decoder.js"></script>
+
 <!-- Neon cursor element -->
 <canvas id="neon-trail"></canvas>
+
 <script src="JavaScript/main.js"></script>
-<script defer="True" src="JavaScript/responsive.js"></script></body>
+<script defer src="JavaScript/responsive.js"></script>
+
+
+<!-- Floating Project Window -->
+
+<dialog id="project-modal"
+        class="project-modal"
+        aria-label="Project details">
+
+    <div class="project-modal-header">
+
+        <span>PROJECT DETAILS</span>
+
+        <button
+            type="button"
+            class="project-close"
+            onclick="closeProject()"
+            aria-label="Close project">
+
+            &times;
+
+        </button>
+
+    </div>
+
+    <iframe
+        id="project-frame"
+        title="Project details"
+        src="about:blank">
+    </iframe>
+
+</dialog>
+
+<script src="JavaScript/Projects.js" defer></script>
+
+</body>
 </html>

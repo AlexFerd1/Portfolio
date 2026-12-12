@@ -1,0 +1,228 @@
+/* Project launch buttons: reuse existing positioning and neon borders. */
+#Projects button.project-dropdown__face { width:100%; text-align:left; font:inherit; }
+#Projects .project-launch-arrow { position:absolute; right:18px; top:50%; transform:translateY(-50%); font:20px Arial,sans-serif; }
+#Projects button.project-dropdown__face:hover { box-shadow:0 0 12px #6971ff,0 0 25px #6c37ff !important; }
+#Projects button.project-dropdown__face:focus-visible { outline:2px solid white; outline-offset:5px; }
+/* Native dialog sits above the canvas, navigation and Spline scenes. */
+#project-modal { position:fixed; inset:0; margin:auto; width:min(85vw,1200px); height:min(86dvh,900px); max-width:none; max-height:none; padding:0; box-sizing:border-box; background:rgba(10,10,17,.90); color:white; border:1.5px solid #6971ff; border-radius:15px; box-shadow:0 0 12px #6c37ff88,0 0 30px #5530d877,0 15px 60px #0009; backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px); overflow:hidden; }
+#project-modal[open] { display:flex; flex-direction:column; animation:pm-enter .25s ease-out; }
+#project-modal::backdrop { background:#0005; backdrop-filter:blur(3px); }
+html.pm-locked,html.pm-locked body { overflow:hidden !important; overscroll-behavior:none; }
+.pm-header { display:flex; align-items:center; justify-content:space-between; padding:12px 20px; border-bottom:1px solid #8061ff40; flex-shrink:0; }
+.pm-header span { font:12px monospace; letter-spacing:1.5px; color:#ac99ff; }
+.pm-close { width:35px; height:35px; background:#ffffff08; color:#fff; border:1px solid #ffffff35; border-radius:7px; font:26px Arial,sans-serif; cursor:pointer; }
+.pm-close:hover,.pm-close:focus-visible { border-color:#8061ff; box-shadow:0 0 10px #6c37ff; }
+#project-frame { display:block; width:100%; flex:1; min-height:0; border:0; background:transparent; }
+@keyframes pm-enter { from { opacity:0; transform:scale(.95) translateY(8px); } to { opacity:1; transform:none; } }
+@media(max-width:768px) { #project-modal { width:94vw; height:90dvh; } .pm-header { padding:10px 14px; } }
+@media(prefers-reduced-motion:reduce) { #project-modal[open] { animation:none; } }
+
+/* ========================================
+   EXISTING PROJECT BUTTONS
+======================================== */
+
+#Projects button.project-dropdown__face {
+    width: 100%;
+    text-align: left;
+    transition: box-shadow 0.25s ease;
+}
+
+#Projects button.project-dropdown__face:hover {
+    box-shadow:
+        0 0 12px #6c37ff,
+        0 0 25px #5530d8 !important;
+}
+
+.project-open-arrow {
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-size: 22px;
+}
+
+
+/* ========================================
+   FLOATING PROJECT WINDOW
+======================================== */
+
+#project-modal {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+
+    width: 85vw;
+    height: 86dvh;
+
+    max-width: 1400px;
+    max-height: 1000px;
+
+    padding: 0;
+    box-sizing: border-box;
+
+    background: rgba(10, 10, 17, 0.83);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    color: white;
+
+    border: 2px solid #6971ff;
+    border-radius: 18px;
+
+    box-shadow:
+        0 0 8px #6c37ff,
+        0 0 25px #5530d880,
+        0 15px 60px #00000099;
+
+    overflow: hidden;
+}
+
+#project-modal:not([open]) {
+    display: none;
+}
+
+#project-modal[open] {
+    display: flex;
+    flex-direction: column;
+
+    animation: projectModalOpen 0.3s ease-out;
+}
+
+
+/* Background behind project window */
+
+#project-modal::backdrop {
+    background: rgba(0, 0, 0, 0.30);
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+}
+
+
+/* Prevent background scrolling */
+
+html:has(#project-modal[open]),
+body:has(#project-modal[open]) {
+    overflow: hidden !important;
+    scroll-snap-type: none !important;
+}
+
+
+/* ========================================
+   WINDOW HEADER
+======================================== */
+
+.project-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 12px 20px;
+
+    flex-shrink: 0;
+
+    background: rgba(255, 255, 255, 0.025);
+
+    border-bottom:
+        1px solid rgba(105, 113, 255, 0.35);
+}
+
+.project-modal-header span {
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #ac99ff;
+}
+
+
+/* ========================================
+   CLOSE BUTTON
+======================================== */
+
+.project-close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 35px;
+    height: 35px;
+
+    color: white;
+    font-size: 26px;
+
+    background: rgba(255, 255, 255, 0.05);
+
+    border: 1px solid #ffffff40;
+    border-radius: 7px;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.project-close:hover {
+    border-color: #6971ff;
+    box-shadow: 0 0 12px #6c37ff;
+}
+
+
+/* ========================================
+   EMBEDDED PROJECT PAGE
+======================================== */
+
+#project-frame {
+    display: block;
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+
+    border: none;
+    background: transparent;
+}
+
+
+/* ========================================
+   OPENING ANIMATION
+======================================== */
+
+@keyframes projectModalOpen {
+
+    from {
+        opacity: 0;
+        transform: scale(0.95) translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 1100px) {
+
+    #project-modal {
+        width: 94vw;
+        height: 88dvh;
+        border-radius: 13px;
+    }
+
+    .project-modal-header {
+        padding: 10px 15px;
+    }
+
+    .project-modal-header span {
+        font-size: 11px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #project-modal[open] {
+        animation: none;
+    }
+}

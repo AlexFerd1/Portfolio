@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Custom Guitar</title>
+
+    <link rel="stylesheet" href="../Css/ProjectPage.css">
+
+    <script src="../JavaScript/ProjectPage.js" defer></script>
+</head>
+
+<body>
+
+<main class="project-content">
+
+    <!-- PROJECT HEADER -->
+
+    <div class="project-status">
+        MECHANICAL DESIGN / IN DEVELOPMENT
+    </div>
+
+    <h1 class="project-title">
+        Custom Guitar
+    </h1>
+
+    <p class="project-subtitle">
+        Reverse Engineering | 3D Scanning | CAD
+    </p>
+
+
+    <!-- MEDIA GALLERY -->
+
+    <div id="project-media" class="project-media">
+        Media coming soon
+    </div>
+
+    <div id="media-caption" class="media-caption"></div>
+
+    <div class="media-tabs">
+
+        <button class="media-tab"
+                data-type="image"
+                data-src="../media/guitar/cad.png"
+                data-caption="Custom Guitar CAD Model">
+            CAD
+        </button>
+
+        <button class="media-tab"
+                data-type="image"
+                data-src="../media/guitar/scan.png"
+                data-caption="3D Scanned Guitar Geometry">
+            3D Scan
+        </button>
+
+        <button class="media-tab"
+                data-type="image"
+                data-src="../media/guitar/design.png"
+                data-caption="Guitar Design Development">
+            Design
+        </button>
+
+        <button class="media-tab"
+                data-type="video"
+                data-src="../media/guitar/demo.mp4"
+                data-caption="Guitar Project Demonstration">
+            ▶ Video
+        </button>
+
+    </div>
+
+
+    <!-- PROJECT METRICS -->
+
+    <div class="project-stats">
+
+        <div class="project-stat">
+            <h3>2</h3>
+            <p>Reference Guitars</p>
+        </div>
+
+        <div class="project-stat">
+            <h3>3D</h3>
+            <p>Scanning</p>
+        </div>
+
+        <div class="project-stat">
+            <h3>CAD</h3>
+            <p>Design</p>
+        </div>
+
+    </div>
+
+
+    <!-- 01 PROJECT OVERVIEW -->
+
+    <section class="project-section">
+
+        <h2>
+            <span class="section-number">01</span>
+            Project Overview
+        </h2>
+
+        <p>
+            Development of a custom electric guitar
+            combining design elements from two
+            existing guitar body styles.
+        </p>
+
+    </section>
+
+
+    <!-- 02 REVERSE ENGINEERING -->
+
+    <section class="project-section">
+
+        <h2>
+            <span class="section-number">02</span>
+            3D Scanning & Reverse Engineering
+        </h2>
+
+        <p>
+            The project will use 3D scanning to capture
+            existing guitar geometries and import
+            them into CAD software.
+        </p>
+
+        <!-- Add scanning photos here -->
+
+    </section>
+
+
+    <!-- 03 CAD AND DESIGN -->
+
+    <section class="project-section">
+
+        <h2>
+            <span class="section-number">03</span>
+            CAD & Design Development
+        </h2>
+
+        <p>
+            Combining body geometries and customizing
+            the shape, hardware mounting locations
+            and overall design.
+        </p>
+
+        <!-- Add CAD photos here -->
+
+    </section>
+
+
+    <!-- 04 HARDWARE -->
+
+    <section class="project-section">
+
+        <h2>
+            <span class="section-number">04</span>
+            Hardware Integration
+        </h2>
+
+        <p>
+            Selection and integration of guitar
+            hardware, electronics and tremolo system.
+        </p>
+
+        <!-- Add hardware photos here -->
+
+    </section>
+
+
+    <!-- 05 MANUFACTURING -->
+
+    <section class="project-section">
+
+        <h2>
+            <span class="section-number">05</span>
+            Manufacturing & Assembly
+        </h2>
+
+        <p>
+            Future fabrication, assembly and testing
+            of the custom guitar design.
+        </p>
+
+        <!-- Add manufacturing photos here -->
+
+        <!-- Add demonstration videos here -->
+
+    </section>
+
+</main>
+
+
+<!-- ENLARGED IMAGE VIEWER -->
+
+<dialog id="image-viewer"
+        class="image-viewer"
+        aria-label="Enlarged project image">
+
+    <div class="image-viewer-header">
+
+        <span>MEDIA VIEWER</span>
+
+        <button type="button"
+                class="project-close"
+                onclick="closeImage()"
+                aria-label="Close image">
+            &times;
+        </button>
+
+    </div>
+
+    <img id="enlarged-image" alt="Project image">
+
+</dialog>
+
+</body>
+</html>

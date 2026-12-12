@@ -77,6 +77,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Capture phase also catches gestures initiated over Spline viewers.
   // Shift/Alt/Ctrl/Meta modifiers and form/dropdown scroll remain untouched.
   window.addEventListener('wheel', event => {
+    if (document.getElementById('project-modal')?.open) return;
     if (!desktopSnap.matches || sections.length < 2 || document.body.classList.contains('loading')) return;
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     if (event.target.closest('input, textarea, select, [contenteditable="true"], .project-dropdown__items, .nav-links.is-open')) return;
@@ -98,6 +99,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Keyboard navigation should work independently of the wheel.
   window.addEventListener('keydown', event => {
+    if (document.getElementById('project-modal')?.open) return;
     if (!desktopSnap.matches || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
     if (event.target.closest('input,textarea,select,[contenteditable="true"]')) return;
     let next = null;
@@ -189,6 +191,11 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   window.addEventListener('touchstart', e => {
+    if (document.getElementById('project-modal')?.open) {
+    finger = null;
+    cancelTouchTween();
+    return;
+}
     if (!mobileViewport.matches || e.touches.length!==1) return;
     if (e.target.closest(swipeIgnore)) {finger=null;return;}
     const touch=e.touches[0];
@@ -198,6 +205,10 @@ document.addEventListener('DOMContentLoaded', () => {
   },{passive:true,capture:true});
 
   window.addEventListener('touchmove', e => {
+    if (document.getElementById('project-modal')?.open) {
+    finger = null;
+    return;
+}
     if (!finger || !mobileViewport.matches || e.touches.length!==1) return;
     const t=e.touches[0];
     const dx=t.clientX-finger.x,dy=t.clientY-finger.y;
@@ -221,6 +232,10 @@ document.addEventListener('DOMContentLoaded', () => {
   },{passive:false,capture:true});
 
   window.addEventListener('touchend',e => {
+    if (document.getElementById('project-modal')?.open) {
+    finger = null;
+    return;
+}
     if (!finger) return;
     const gesture=finger;finger=null;
     if (!gesture.handled || !gesture.intent || performance.now()<touchLockUntil) return;

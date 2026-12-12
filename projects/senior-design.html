@@ -1,0 +1,419 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Senior Design | Electric Catamaran</title>
+
+    <link rel="stylesheet"
+          href="../Css/ProjectPage.css">
+
+    <script src="../JavaScript/ProjectPage.js"
+            defer></script>
+
+</head>
+
+<body>
+
+<main class="project-content">
+
+    <!-- PROJECT HEADER -->
+
+    <div class="project-status">
+        SENIOR DESIGN / IN DEVELOPMENT
+    </div>
+
+    <h1 class="project-title">
+        Electric Catamaran
+    </h1>
+
+    <p class="project-subtitle">
+        American Society of Naval Engineers (ASNE) |
+        2027 Promoting Electric Propulsion (PEP)
+        Competition
+    </p>
+
+
+    <!-- MEDIA DISPLAY -->
+
+    <div id="project-media" class="project-media">
+        Media coming soon
+    </div>
+
+    <div id="media-caption" class="media-caption">
+        Catamaran CAD Assembly
+    </div>
+
+
+    <!-- MEDIA GALLERY TABS -->
+
+    <div class="media-tabs">
+
+        <button
+            type="button"
+            class="media-tab"
+            data-type="image"
+            data-src="../media/senior-design/cad.png"
+            data-caption="Catamaran CAD Assembly">
+
+            CAD
+
+        </button>
+
+        <button
+            type="button"
+            class="media-tab"
+            data-type="image"
+            data-src="../media/senior-design/fea.png"
+            data-caption="Finite Element Analysis">
+
+            FEA
+
+        </button>
+
+        <button
+            type="button"
+            class="media-tab"
+            data-type="image"
+            data-src="../media/senior-design/cfd.png"
+            data-caption="Computational Fluid Dynamics">
+
+            CFD
+
+        </button>
+
+          <!-- Photo 1 -->
+        <button
+             type="button"
+             class="media-tab"
+             data-type="image"
+             data-src="../media/senior-design/manufacturing/Hull Mold XPS.JPEG"
+             data-caption="Catamaran Manufacturing">
+
+           Manufacturing
+
+         </button>
+            
+        <button
+            type="button"
+            class="media-tab"
+            data-type="video"
+            data-src="../media/senior-design/testing.mp4"
+            data-caption="Project Demonstration">
+
+            ▶ Video
+
+        </button>
+
+    </div>
+
+
+    <!-- PROJECT METRICS -->
+
+    <div class="project-stats">
+
+        <div class="project-stat">
+            <h3>60 in</h3>
+            <p>Hull Length</p>
+        </div>
+
+        <div class="project-stat">
+            <h3>60 lb</h3>
+            <p>Payload</p>
+        </div>
+
+        <div class="project-stat">
+            <h3>6</h3>
+            <p>Team Members</p>
+        </div>
+
+    </div>
+
+
+    <!-- 01 PROJECT OVERVIEW -->
+
+    <section class="project-section">
+
+        <h2>
+            <span class="section-number">01</span>
+            Project Overview
+        </h2>
+
+        <p>
+            Leading a six-member engineering team
+            developing a dual-motor electric catamaran
+            for the 2027 American Society of Naval
+            Engineers Promoting Electric Propulsion
+            competition.
+        </p>
+
+    </section>
+
+
+    <!-- 02 COMPETITION REQUIREMENTS -->
+
+    <section class="project-section">
+
+        <h2>
+            <span class="section-number">02</span>
+            Competition Requirements
+        </h2>
+
+        <ul>
+            <li>60 lb payload capacity</li>
+            <li>Electric propulsion</li>
+            <li>Remote-controlled operation</li>
+        </ul>
+
+    </section>
+
+
+    <!-- 03 CAD -->
+
+    <section class="project-section">
+
+        <h2>
+            <span class="section-number">03</span>
+            CAD & Hull Design
+        </h2>
+
+        <p>
+            Development of catamaran hull geometry,
+            mechanical assemblies, component packaging
+            and system integration.
+        </p>
+
+        <!-- Add CAD photos here -->
+
+    </section>
+
+
+    <!-- 04 FEA -->
+
+    <section class="project-section" id="fea">
+
+        <h2>
+            <span class="section-number">04</span>
+            Finite Element Analysis (FEA)
+        </h2>
+
+        <p>
+            Structural analysis of the hull and
+            load-bearing components.
+        </p>
+
+        <ul>
+            <li>Material properties</li>
+            <li>Loading and boundary conditions</li>
+            <li>Mesh convergence</li>
+            <li>Von Mises stress</li>
+            <li>Displacement</li>
+            <li>Factor of safety</li>
+        </ul>
+
+        <!-- Add FEA results here -->
+<div class="section-gallery">
+
+    <figure>
+        <img
+            src="../media/senior-design/fea/stress.png"
+            alt="Von Mises Stress"
+            onclick="openImage(this.src, this.alt)"
+            loading="lazy">
+
+        <figcaption>
+            Von Mises Stress Distribution
+        </figcaption>
+    </figure>
+
+    <figure>
+        <img
+            src="../media/senior-design/fea/displacement.png"
+            alt="Total Displacement"
+            onclick="openImage(this.src, this.alt)"
+            loading="lazy">
+
+        <figcaption>
+            Total Displacement
+        </figcaption>
+    </figure>
+
+</div>
+    </section>
+
+
+    <!-- 05 CFD -->
+
+    <section class="project-section" id="cfd">
+
+        <h2>
+            <span class="section-number">05</span>
+            Computational Fluid Dynamics (CFD)
+        </h2>
+
+        <p>
+            Hydrodynamic analysis of the catamaran
+            hull to evaluate fluid flow and
+            propulsion efficiency.
+        </p>
+
+        <ul>
+            <li>Fluid domain and mesh</li>
+            <li>Flow boundary conditions</li>
+            <li>Velocity streamlines</li>
+            <li>Pressure distribution</li>
+            <li>Hydrodynamic drag</li>
+        </ul>
+
+        <!-- Add CFD results here -->
+<div class="section-gallery">
+
+    <figure>
+        <img
+            src="../media/senior-design/cfd/velocity.png"
+            alt="Velocity Distribution"
+            onclick="openImage(this.src, this.alt)"
+            loading="lazy">
+
+        <figcaption>
+            Velocity Distribution
+        </figcaption>
+    </figure>
+
+    <figure>
+        <video controls playsinline preload="none">
+
+            <source
+                src="../media/senior-design/cfd/flow-animation.mp4"
+                type="video/mp4">
+
+        </video>
+
+        <figcaption>
+            CFD Flow Animation
+        </figcaption>
+    </figure>
+
+</div>
+    </section>
+
+
+    <!-- 06 PROPULSION -->
+
+    <section class="project-section">
+
+        <h2>
+            <span class="section-number">06</span>
+            Propulsion System
+        </h2>
+
+        <p>
+            Development of a shared 12S2P LiPo
+            battery architecture supplying two
+            brushless motors through electronic
+            speed controllers.
+        </p>
+
+        <!-- Add electrical diagrams here -->
+
+    </section>
+
+
+    <!-- 07 MANUFACTURING -->
+
+    <section class="project-section">
+
+        <h2>
+            <span class="section-number">07</span>
+            Manufacturing & Testing
+        </h2>
+
+        <p>
+            Composite manufacturing planning
+            using CNC-machined foam molds
+            and fiberglass construction.
+        </p>
+
+        <!-- Add manufacturing photos here -->
+
+<div class="section-gallery">
+
+    <figure>
+
+        <img
+            src="../media/senior-design/manufacturing/Hull Mold XPS.JPEG"
+            alt="Catamaran Manufacturing"
+            onclick="openImage(this.src, this.alt)"
+            loading="lazy">
+
+        <figcaption>
+            Catamaran Manufacturing
+        </figcaption>
+
+    </figure>
+        <!-- New Photo -->
+    <figure>
+        <img
+            src="../media/senior-design/manufacturing/Hull Mold XPS.JPEG"
+            alt="Manufacturing Progress"
+            onclick="openImage(this.src, this.alt)"
+            loading="lazy">
+
+        <figcaption>Manufacturing Progress</figcaption>
+    </figure>
+
+    <!-- New Photo -->
+    <figure>
+        <img
+            src="../media/senior-design/manufacturing/Hull Mold XPS.JPEG"
+            alt="Hull Construction"
+            onclick="openImage(this.src, this.alt)"
+            loading="lazy">
+
+        <figcaption>Hull Construction</figcaption>
+    </figure>
+
+</div>
+
+        <!-- Add testing videos here -->
+
+    </section>
+
+</main>
+
+
+<!-- ENLARGED IMAGE VIEWER -->
+
+<dialog id="image-viewer"
+        class="image-viewer"
+        aria-label="Enlarged project image">
+
+    <div class="image-viewer-header">
+
+        <span>MEDIA VIEWER</span>
+
+        <button
+            type="button"
+            class="project-close"
+            onclick="closeImage()"
+            aria-label="Close image">
+
+            &times;
+
+        </button>
+
+    </div>
+
+    <img id="enlarged-image"
+         alt="Enlarged project image">
+
+</dialog>
+
+</body>
+</html>

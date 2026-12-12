@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio Website</title>
+
+    <link rel="stylesheet" href="../Css/ProjectPage.css">
+
+    <script src="../JavaScript/ProjectPage.js" defer></script>
+</head>
+
+<body>
+
+<main class="project-content">
+
+    <!-- PROJECT HEADER -->
+
+    <div class="project-status">
+        WEB DEVELOPMENT / PERSONAL PROJECT
+    </div>
+
+    <h1 class="project-title">
+        Portfolio Website
+    </h1>
+
+    <p class="project-subtitle">
+        Front-End Development | Interactive 3D Design
+    </p>
+
+
+    <!-- MEDIA GALLERY -->
+
+    <div id="project-media" class="project-media">
+        Media coming soon
+    </div>
+
+    <div id="media-caption" class="media-caption"></div>
+
+    <div class="media-tabs">
+
+        <button class="media-tab"
+                data-type="image"
+                data-src="../media/portfolio/home.png"
+                data-caption="Website Homepage">
+            Website
+        </button>
+
+        <button class="media-tab"
+                data-type="image"
+                data-src="../media/portfolio/interface.png"
+                data-caption="User Interface Design">
+            Interface
+        </button>
+
+        <button class="media-tab"
+                data-type="image"
+                data-src="../media/portfolio/code.png"
+                data-caption="Website Development">
+            Code
+        </button>
+
+        <button class="media-tab"
+                data-type="video"
+                data-src="../media/portfolio/demo.mp4"
+                data-caption="Website Demonstration">
+            ▶ Video
+        </button>
+
+    </div>
+
+
+    <!-- PROJECT METRICS -->
+
+    <div class="project-stats">
+
+        <div class="project-stat">
+            <h3>HTML</h3>
+            <p>Structure</p>
+        </div>
+
+        <div class="project-stat">
+            <h3>CSS</h3>
+            <p>Styling</p>
+        </div>
+
+        <div class="project-stat">
+            <h3>JS</h3>
+            <p>Interactivity</p>
+        </div>
+
+    </div>
+
+
+    <!-- 01 PROJECT OVERVIEW -->
+
+    <section class="project-section">
+
+        <h2>
+            <span class="section-number">01</span>
+            Project Overview
+        </h2>
+
+        <p>
+            A custom personal portfolio website
+            designed to showcase engineering,
+            programming and design projects.
+        </p>
+
+    </section>
+
+
+    <!-- 02 INTERFACE DESIGN -->
+
+    <section class="project-section">
+
+        <h2>
+            <span class="section-number">02</span>
+            User Interface Design
+        </h2>
+
+        <p>
+            A space-inspired interface featuring
+            neon accents, interactive animations
+            and responsive navigation.
+        </p>
+
+        <!-- Add website screenshots here -->
+
+    </section>
+
+
+    <!-- 03 INTERACTIVE 3D MODELS -->
+
+    <section class="project-section">
+
+        <h2>
+            <span class="section-number">03</span>
+            Interactive 3D Models
+        </h2>
+
+        <p>
+            Integration of interactive Spline 3D
+            models throughout the website.
+        </p>
+
+        <!-- Add 3D model screenshots here -->
+
+    </section>
+
+
+    <!-- 04 JAVASCRIPT FUNCTIONALITY -->
+
+    <section class="project-section">
+
+        <h2>
+            <span class="section-number">04</span>
+            JavaScript Functionality
+        </h2>
+
+        <ul>
+            <li>Animated glyph decoding loading screen</li>
+            <li>Custom section scrolling</li>
+            <li>Glowing cursor trail</li>
+            <li>Responsive navigation</li>
+            <li>Interactive project modals</li>
+            <li>Image and video galleries</li>
+        </ul>
+
+        <!-- Add code screenshots here -->
+
+    </section>
+
+
+    <!-- 05 RESPONSIVE DESIGN -->
+
+    <section class="project-section">
+
+        <h2>
+            <span class="section-number">05</span>
+            Responsive Design
+        </h2>
+
+        <p>
+            Adaptation of the website layout and
+            interactions for desktop, tablet
+            and mobile devices.
+        </p>
+
+        <!-- Add mobile screenshots here -->
+
+    </section>
+
+</main>
+
+
+<!-- ENLARGED IMAGE VIEWER -->
+
+<dialog id="image-viewer"
+        class="image-viewer"
+        aria-label="Enlarged project image">
+
+    <div class="image-viewer-header">
+
+        <span>MEDIA VIEWER</span>
+
+        <button type="button"
+                class="project-close"
+                onclick="closeImage()"
+                aria-label="Close image">
+            &times;
+        </button>
+
+    </div>
+
+    <img id="enlarged-image" alt="Project image">
+
+</dialog>
+
+</body>
+</html>

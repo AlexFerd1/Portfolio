@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AI ASL Detection</title>
+
+    <link rel="stylesheet" href="../Css/ProjectPage.css">
+
+    <script src="../JavaScript/ProjectPage.js" defer></script>
+</head>
+
+<body>
+
+<main class="project-content">
+
+    <!-- PROJECT HEADER -->
+
+    <div class="project-status">
+        COMPUTER VISION / MACHINE LEARNING
+    </div>
+
+    <h1 class="project-title">
+        AI ASL Detection
+    </h1>
+
+    <p class="project-subtitle">
+        American Sign Language Recognition
+    </p>
+
+
+    <!-- MEDIA GALLERY -->
+
+    <div id="project-media" class="project-media">
+        Media coming soon
+    </div>
+
+    <div id="media-caption" class="media-caption"></div>
+
+    <div class="media-tabs">
+
+        <button class="media-tab"
+                data-type="image"
+                data-src="../media/asl/detection.png"
+                data-caption="ASL Gesture Detection">
+            Detection
+        </button>
+
+        <button class="media-tab"
+                data-type="image"
+                data-src="../media/asl/landmarks.png"
+                data-caption="Hand Landmark Tracking">
+            Landmarks
+        </button>
+
+        <button class="media-tab"
+                data-type="image"
+                data-src="../media/asl/training.png"
+                data-caption="Model Training">
+            Training
+        </button>
+
+        <button class="media-tab"
+                data-type="video"
+                data-src="../media/asl/demo.mp4"
+                data-caption="ASL Detection Demonstration">
+            ▶ Video
+        </button>
+
+    </div>
+
+
+    <!-- PROJECT METRICS -->
+
+    <div class="project-stats">
+
+        <div class="project-stat">
+            <h3>Python</h3>
+            <p>Programming Language</p>
+        </div>
+
+        <div class="project-stat">
+            <h3>ML / AI</h3>
+            <p>Technology</p>
+        </div>
+
+        <div class="project-stat">
+            <h3>ASL</h3>
+            <p>Application</p>
+        </div>
+
+    </div>
+
+
+    <!-- 01 PROJECT OVERVIEW -->
+
+    <section class="project-section">
+
+        <h2>
+            <span class="section-number">01</span>
+            Project Overview
+        </h2>
+
+        <p>
+            Development of a computer vision system
+            capable of recognizing American Sign
+            Language hand gestures in real time.
+        </p>
+
+    </section>
+
+
+    <!-- 02 TECHNOLOGIES -->
+
+    <section class="project-section">
+
+        <h2>
+            <span class="section-number">02</span>
+            Technologies
+        </h2>
+
+        <ul>
+            <li>Python</li>
+            <li>MediaPipe</li>
+            <li>OpenCV</li>
+            <li>TensorFlow</li>
+            <li>PyTorch</li>
+        </ul>
+
+    </section>
+
+
+    <!-- 03 HAND LANDMARK DETECTION -->
+
+    <section class="project-section">
+
+        <h2>
+            <span class="section-number">03</span>
+            Hand Landmark Detection
+        </h2>
+
+        <p>
+            Hand landmark tracking using MediaPipe
+            to identify hand geometry and gesture
+            positions.
+        </p>
+
+        <!-- Add hand tracking photos here -->
+
+    </section>
+
+
+    <!-- 04 DATASET AND MODEL TRAINING -->
+
+    <section class="project-section">
+
+        <h2>
+            <span class="section-number">04</span>
+            Dataset & Model Training
+        </h2>
+
+        <p>
+            Development of a custom labeled dataset
+            for training a gesture recognition model.
+        </p>
+
+        <!-- Add training results here -->
+
+    </section>
+
+
+    <!-- 05 TESTING AND RESULTS -->
+
+    <section class="project-section">
+
+        <h2>
+            <span class="section-number">05</span>
+            Testing & Results
+        </h2>
+
+        <p>
+            Evaluation of gesture recognition
+            performance under different lighting
+            and hand positioning conditions.
+        </p>
+
+        <!-- Add demonstration videos here -->
+
+    </section>
+
+</main>
+
+
+<!-- ENLARGED IMAGE VIEWER -->
+
+<dialog id="image-viewer"
+        class="image-viewer"
+        aria-label="Enlarged project image">
+
+    <div class="image-viewer-header">
+
+        <span>MEDIA VIEWER</span>
+
+        <button type="button"
+                class="project-close"
+                onclick="closeImage()"
+                aria-label="Close image">
+            &times;
+        </button>
+
+    </div>
+
+    <img id="enlarged-image" alt="Project image">
+
+</dialog>
+
+</body>
+</html>
